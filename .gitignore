@@ -1,0 +1,51 @@
+# Ignore everything in Assets
+Assets/*
+
+# But allow Symphony
+!Assets/Symphony/
+!Assets/Symphony/**
+
+# Unity junk folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+
+# IDE
+.vs/
+.vscode/
+
+# Unity cache
+MemoryCaptures/
+Recordings/
+
+# Keep packages manifest but ignore lock if desired
+Packages/packages-lock.json
+
+# Visual Studio / Rider generated files
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# VS Code / Visual Studio folders
+.vs/
+.vscode/
+
+# Unity generated IDE files
+*.unityproj
+*.pidb.meta
+*.pdb.meta
+
+# OS junk
+.DS_Store
+Thumbs.db

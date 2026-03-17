@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ddbe4928dea92c1488aa4aa88c9a115c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - fireBallPrefab: {fileID: 5188783057553022352, guid: 6bf988b38c12d944995db8d655590fb1,
+      type: 3}
+  - firePoint: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8a88ce1ba855e6a42a602026f1f73ea3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - footstepAudio: {instanceID: 0}
+  - walkingClip: {fileID: 8300000, guid: ee304a52d07162e4f9dcae11622d63be, type: 3}
+  - runningClip: {fileID: 8300000, guid: ee304a52d07162e4f9dcae11622d63be, type: 3}
+  - characterController: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

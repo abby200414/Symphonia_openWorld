@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8099426c407d0284098395c99b8b2f02, type: 3}
+  m_Name: ManaRing
+  m_EditorClassIdentifier: 
+  prefab: {fileID: 2301230378267523170, guid: d3d1e4c3ab16fd44c82429c76be011b8, type: 3}
+  type: 1
+  description: 
+  atkBonus: 0
+  defenceBonus: 0
